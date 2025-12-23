@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buquê</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  background: linear-gradient(135deg, #fceabb, #f8b500, #ff9a9e);
+  background-size: 400% 400%;
+  animation: gradientBG 20s ease infinite;
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+}
+
+@keyframes gradientBG {
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+@keyframes glow {
+  0% { text-shadow: 0 0 5px #fff;}
+  50% { text-shadow: 0 0 20px #ff4a91;}
+  100% { text-shadow: 0 0 5px #fff;}
+}
+
+.message {
+  margin-top: 20px;
+  font-size: 20px;
+  text-align: center;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+/* Buquê estático */
+.bouquet {
+  width: 300px; /* ajuste conforme necessário */
+  height: auto;
+  margin-top: 50px;
+}
+
+/* Botão de retorno */
+.return-btn {
+  margin-top: 30px;
+  padding: 12px 25px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #ff7eb9, #ff4a91);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.return-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+<body>
+
+<!-- Buquê como imagem -->
+<img src="buque.jpg" alt="Buquê" class="bouquet">
+
+<div class="message">🌸 Algumas pessoas não acessam… Elas pertencem 🌸</div>
+
+<!-- Botão de retorno -->
+<button class="return-btn" onclick="window.location.href='index.html'">Voltar ao início</button>
+
+</body>
+</html>
